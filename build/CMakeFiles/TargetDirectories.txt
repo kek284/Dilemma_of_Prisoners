@@ -1,0 +1,11 @@
+/home/kozub/codic2dot0/all tasks/Lab_2/build/CMakeFiles/prisoners_dilemma.dir
+/home/kozub/codic2dot0/all tasks/Lab_2/build/CMakeFiles/test.dir
+/home/kozub/codic2dot0/all tasks/Lab_2/build/CMakeFiles/edit_cache.dir
+/home/kozub/codic2dot0/all tasks/Lab_2/build/CMakeFiles/rebuild_cache.dir
+/home/kozub/codic2dot0/all tasks/Lab_2/build/tests/CMakeFiles/test_strategy.dir
+/home/kozub/codic2dot0/all tasks/Lab_2/build/tests/CMakeFiles/test_matrix.dir
+/home/kozub/codic2dot0/all tasks/Lab_2/build/tests/CMakeFiles/test_factory.dir
+/home/kozub/codic2dot0/all tasks/Lab_2/build/tests/CMakeFiles/test_simulator.dir
+/home/kozub/codic2dot0/all tasks/Lab_2/build/tests/CMakeFiles/test.dir
+/home/kozub/codic2dot0/all tasks/Lab_2/build/tests/CMakeFiles/edit_cache.dir
+/home/kozub/codic2dot0/all tasks/Lab_2/build/tests/CMakeFiles/rebuild_cache.dir
