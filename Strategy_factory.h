@@ -1,3 +1,4 @@
+//Strategy_factory.h
 #ifndef STRATEGY_FACTORY_H
 #define STRATEGY_FACTORY_H
 
@@ -5,35 +6,51 @@
 #include <map>
 #include <string>
 #include <vector>
-#include "Strategy.h"  
+#include "Strategy.h"
 
-class Strategyfactory {
-    private:
-        std::map<std::string, std::unique_ptr<Strategy>> prototypes; //ключ - имя значение - указ на обьект прототип стратегии
+// Фабрика стратегий: хранит прототипы и создаёт их копии
+class StrategyFactory {
+private:
+    // Ключ — имя стратегии, значение — прототип (unique_ptr)
+    std::map<std::string, std::unique_ptr<Strategy>> prototypes;
 
-    public:
-    //добавляем стратегию по имени
-        void add(const std::string& name, std::unique_ptr<Strategy> st) {
-        prototypes[name] = move(st);
-        } //регистрация стратегии в фабрике
-    //создаем копию стртаегии 
-    std::unique_ptr<Strategy> create(const std::string& name) {
-        auto term = prototypes.find(name);
-        if (term != prototypes.end()) { //то есть если имя нашлось 
-            return term->second->clone();
+public:
+    StrategyFactory() = default;
+
+    // Запрещаем копирование
+    StrategyFactory(const StrategyFactory&) = delete;
+    StrategyFactory& operator=(const StrategyFactory&) = delete;
+
+    // Добавление новой стратегии в фабрику
+    void add(const std::string& name, std::unique_ptr<Strategy> strategy) {
+        prototypes[name] = std::move(strategy);
+    }
+
+    // Создание копии стратегии по имени
+    std::unique_ptr<Strategy> create(const std::string& name) const {
+        auto it = prototypes.find(name);
+        if (it != prototypes.end()) {
+            return it->second->clone();
         }
         return nullptr;
     }
-    // Метод для получения списка всех доступных стратегий
-    std::vector<std::string> getAvailableStrategies() {
+
+    // Получение списка всех зарегистрированных стратегий
+    std::vector<std::string> getAvailableStrategies() const {
         std::vector<std::string> names;
-        for (const auto& pair : prototypes) {
-            names.push_back(pair.first);
+        for (const auto& [name, _] : prototypes) {
+            names.push_back(name);
         }
         return names;
     }
-    void registerAllStrategies(Strategyfactory& factory);
 
+    // Загружаем конфиги для всех стратегий (по умолчанию ищем в папке configs)
+    void loadAllConfigs(const std::string& configDir = "configs") const {
+        for (const auto& [name, proto] : prototypes) {
+            std::string path = configDir + "/" + name + ".cfg";
+            proto->loadConfig(path);
+        }
+    }
 };
 
-#endif
+#endif // STRATEGY_FACTORY_H

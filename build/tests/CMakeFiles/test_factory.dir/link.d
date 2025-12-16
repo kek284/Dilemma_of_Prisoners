@@ -4,6 +4,7 @@ test_factory: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o \
   CMakeFiles/test_factory.dir/test_factory.cpp.o \
   CMakeFiles/test_factory.dir/__/Strategy.cpp.o \
+  CMakeFiles/test_factory.dir/__/GameMatrix.cpp.o \
   /usr/lib/libgtest_main.so.1.17.0 \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/libpthread.a \
   /usr/lib/libgtest.so.1.17.0 \
@@ -44,6 +45,8 @@ test_factory: \
 CMakeFiles/test_factory.dir/test_factory.cpp.o:
 
 CMakeFiles/test_factory.dir/__/Strategy.cpp.o:
+
+CMakeFiles/test_factory.dir/__/GameMatrix.cpp.o:
 
 /usr/lib/libgtest_main.so.1.17.0:
 

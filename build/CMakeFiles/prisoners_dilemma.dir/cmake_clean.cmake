@@ -1,5 +1,7 @@
 file(REMOVE_RECURSE
   "CMakeFiles/prisoners_dilemma.dir/link.d"
+  "CMakeFiles/prisoners_dilemma.dir/GameMatrix.cpp.o"
+  "CMakeFiles/prisoners_dilemma.dir/GameMatrix.cpp.o.d"
   "CMakeFiles/prisoners_dilemma.dir/Strategy.cpp.o"
   "CMakeFiles/prisoners_dilemma.dir/Strategy.cpp.o.d"
   "CMakeFiles/prisoners_dilemma.dir/main_fixed.cpp.o"

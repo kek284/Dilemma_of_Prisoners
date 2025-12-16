@@ -191,6 +191,30 @@ test_simulator/fast:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_simulator.dir/build.make tests/CMakeFiles/test_simulator.dir/build
 .PHONY : test_simulator/fast
 
+GameMatrix.o: GameMatrix.cpp.o
+.PHONY : GameMatrix.o
+
+# target to build an object file
+GameMatrix.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/prisoners_dilemma.dir/build.make CMakeFiles/prisoners_dilemma.dir/GameMatrix.cpp.o
+.PHONY : GameMatrix.cpp.o
+
+GameMatrix.i: GameMatrix.cpp.i
+.PHONY : GameMatrix.i
+
+# target to preprocess a source file
+GameMatrix.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/prisoners_dilemma.dir/build.make CMakeFiles/prisoners_dilemma.dir/GameMatrix.cpp.i
+.PHONY : GameMatrix.cpp.i
+
+GameMatrix.s: GameMatrix.cpp.s
+.PHONY : GameMatrix.s
+
+# target to generate assembly for a file
+GameMatrix.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/prisoners_dilemma.dir/build.make CMakeFiles/prisoners_dilemma.dir/GameMatrix.cpp.s
+.PHONY : GameMatrix.cpp.s
+
 Strategy.o: Strategy.cpp.o
 .PHONY : Strategy.o
 
@@ -253,6 +277,9 @@ help:
 	@echo "... test_matrix"
 	@echo "... test_simulator"
 	@echo "... test_strategy"
+	@echo "... GameMatrix.o"
+	@echo "... GameMatrix.i"
+	@echo "... GameMatrix.s"
 	@echo "... Strategy.o"
 	@echo "... Strategy.i"
 	@echo "... Strategy.s"

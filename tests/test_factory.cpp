@@ -8,7 +8,7 @@
 
 // 1. Тест фабрики - создание стратегий
 TEST(FactoryTests, FactoryCreatesAllStrategies) {
-    Strategyfactory factory;
+    StrategyFactory factory;
     registerAllStrategies(factory);
     
     EXPECT_NE(factory.create("allc"), nullptr);
@@ -23,7 +23,7 @@ TEST(FactoryTests, FactoryCreatesAllStrategies) {
 
 // 2. Тест фабрики - уникальные объекты
 TEST(FactoryTests, FactoryCreatesUniqueObjects) {
-    Strategyfactory factory;
+    StrategyFactory factory;
     registerAllStrategies(factory);
     
     auto s1 = factory.create("allc");
@@ -91,7 +91,7 @@ TEST(MatrixTests, InvalidCombinationMatrix) {
 
 // 8. Тест стратегии allc - всегда сотрудничает
 TEST(StrategyTests, AllC_AlwaysCooperates) {
-    Strategyfactory factory;
+    StrategyFactory factory;
     registerAllStrategies(factory);
     
     auto strategy = factory.create("allc");
@@ -110,7 +110,7 @@ TEST(StrategyTests, AllC_AlwaysCooperates) {
 
 // 9. Тест стратегии alld - всегда предает
 TEST(StrategyTests, AllD_AlwaysDefects) {
-    Strategyfactory factory;
+    StrategyFactory factory;
     registerAllStrategies(factory);
     
     auto strategy = factory.create("alld");
@@ -129,7 +129,7 @@ TEST(StrategyTests, AllD_AlwaysDefects) {
 
 // 10. Тест стратегии tft - первый ход сотрудничает
 TEST(StrategyTests, TFT_FirstMoveCooperates) {
-    Strategyfactory factory;
+    StrategyFactory factory;
     registerAllStrategies(factory);
     
     auto strategy = factory.create("tft");
@@ -142,7 +142,7 @@ TEST(StrategyTests, TFT_FirstMoveCooperates) {
 
 // 11. Тест стратегии tft - продолжает сотрудничать
 TEST(StrategyTests, TFT_ContinuesCooperating) {
-    Strategyfactory factory;
+    StrategyFactory factory;
     registerAllStrategies(factory);
     
     auto strategy = factory.create("tft");
@@ -157,7 +157,7 @@ TEST(StrategyTests, TFT_ContinuesCooperating) {
 
 // 12. Тест симулятора - начальные очки ноль
 TEST(SimulatorTests, SimulatorInitialScoresZero) {
-    Strategyfactory factory;
+    StrategyFactory factory;
     registerAllStrategies(factory);
     
     auto s1 = factory.create("allc");

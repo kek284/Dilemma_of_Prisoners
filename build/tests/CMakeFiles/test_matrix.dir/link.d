@@ -3,6 +3,8 @@ test_matrix: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o \
   CMakeFiles/test_matrix.dir/test_matrix.cpp.o \
+  CMakeFiles/test_matrix.dir/__/Strategy.cpp.o \
+  CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o \
   /usr/lib/libgtest_main.so.1.17.0 \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/libpthread.a \
   /usr/lib/libgtest.so.1.17.0 \
@@ -41,6 +43,10 @@ test_matrix: \
 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o:
 
 CMakeFiles/test_matrix.dir/test_matrix.cpp.o:
+
+CMakeFiles/test_matrix.dir/__/Strategy.cpp.o:
+
+CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o:
 
 /usr/lib/libgtest_main.so.1.17.0:
 

@@ -1,3 +1,4 @@
+//game_matrix.h
 #ifndef GAME_MATRIX_H
 #define GAME_MATRIX_H
 
@@ -24,7 +25,7 @@ public:
     }
 
     std::vector<int> getScores(char c1, char c2, char c3) {
-        std::string key = {c1, c2, c3};  // ← std::string
+        std::string key = std::string() + c1 + c2 + c3;
         auto it = matrix.find(key);
         if (it != matrix.end()) {
             return it->second;

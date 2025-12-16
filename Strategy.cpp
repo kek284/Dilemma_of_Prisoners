@@ -1,9 +1,12 @@
+//Strategy.cpp
 #include <iostream>
 #include <fstream>
 #include <string>
 #include <vector>
 #include <random>
 #include "Strategy.h"
+#include "Strategy_factory.h"  // добавляем
+
 
 
 class Strategy_1_Only_Coop;
@@ -13,8 +16,6 @@ class Strategy_4_Tit_For_two_Tats;
 class Strategy_5_Random;
 class Strategy_6_Haha_Stupid_People;
 using namespace std;
-class Strategyfactory;
-
 
 class Strategy_1_Only_Coop : public Strategy {
 public:
@@ -268,7 +269,7 @@ private:
 
 #include "Strategy_factory.h"  
 
-void registerAllStrategies(Strategyfactory& factory) {
+void registerAllStrategies(StrategyFactory& factory) {
     factory.add("allc", std::unique_ptr<Strategy>(new Strategy_1_Only_Coop()));
     factory.add("alld", std::unique_ptr<Strategy>(new Strategy_2_Only_Deser()));
     factory.add("tft", std::unique_ptr<Strategy>(new Strategy_3_Tit_For_Tat()));

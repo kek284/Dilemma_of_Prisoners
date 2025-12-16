@@ -7,6 +7,7 @@ set(CMAKE_CXX_STANDARD 14)
 add_executable(prisoners_dilemma
     main_fixed.cpp  # У тебя main_fixed.cpp, а не main.cpp!
     Strategy.cpp
+    GameMatrix.cpp
 )
 
 # Тесты

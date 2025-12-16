@@ -86,20 +86,52 @@ tests/CMakeFiles/test_matrix.dir/test_matrix.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_matrix.dir/test_matrix.cpp.s"
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build/tests" && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/kozub/codic2dot0/all tasks/Lab_2/tests/test_matrix.cpp" -o CMakeFiles/test_matrix.dir/test_matrix.cpp.s
 
+tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.o: tests/CMakeFiles/test_matrix.dir/flags.make
+tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.o: /home/kozub/codic2dot0/all\ tasks/Lab_2/Strategy.cpp
+tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.o: tests/CMakeFiles/test_matrix.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kozub/codic2dot0/all tasks/Lab_2/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.o"
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build/tests" && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.o -MF CMakeFiles/test_matrix.dir/__/Strategy.cpp.o.d -o CMakeFiles/test_matrix.dir/__/Strategy.cpp.o -c "/home/kozub/codic2dot0/all tasks/Lab_2/Strategy.cpp"
+
+tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_matrix.dir/__/Strategy.cpp.i"
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build/tests" && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/kozub/codic2dot0/all tasks/Lab_2/Strategy.cpp" > CMakeFiles/test_matrix.dir/__/Strategy.cpp.i
+
+tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_matrix.dir/__/Strategy.cpp.s"
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build/tests" && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/kozub/codic2dot0/all tasks/Lab_2/Strategy.cpp" -o CMakeFiles/test_matrix.dir/__/Strategy.cpp.s
+
+tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o: tests/CMakeFiles/test_matrix.dir/flags.make
+tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o: /home/kozub/codic2dot0/all\ tasks/Lab_2/GameMatrix.cpp
+tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o: tests/CMakeFiles/test_matrix.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kozub/codic2dot0/all tasks/Lab_2/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o"
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build/tests" && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o -MF CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o.d -o CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o -c "/home/kozub/codic2dot0/all tasks/Lab_2/GameMatrix.cpp"
+
+tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.i"
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build/tests" && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/kozub/codic2dot0/all tasks/Lab_2/GameMatrix.cpp" > CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.i
+
+tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.s"
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build/tests" && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/kozub/codic2dot0/all tasks/Lab_2/GameMatrix.cpp" -o CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.s
+
 # Object files for target test_matrix
 test_matrix_OBJECTS = \
-"CMakeFiles/test_matrix.dir/test_matrix.cpp.o"
+"CMakeFiles/test_matrix.dir/test_matrix.cpp.o" \
+"CMakeFiles/test_matrix.dir/__/Strategy.cpp.o" \
+"CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o"
 
 # External object files for target test_matrix
 test_matrix_EXTERNAL_OBJECTS =
 
 tests/test_matrix: tests/CMakeFiles/test_matrix.dir/test_matrix.cpp.o
+tests/test_matrix: tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.o
+tests/test_matrix: tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o
 tests/test_matrix: tests/CMakeFiles/test_matrix.dir/build.make
 tests/test_matrix: tests/CMakeFiles/test_matrix.dir/compiler_depend.ts
 tests/test_matrix: /usr/lib/libgtest_main.so.1.17.0
 tests/test_matrix: /usr/lib/libgtest.so.1.17.0
 tests/test_matrix: tests/CMakeFiles/test_matrix.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/kozub/codic2dot0/all tasks/Lab_2/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable test_matrix"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/kozub/codic2dot0/all tasks/Lab_2/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable test_matrix"
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build/tests" && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/test_matrix.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

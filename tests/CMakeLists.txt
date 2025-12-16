@@ -13,6 +13,8 @@ target_link_libraries(test_strategy GTest::gtest GTest::gtest_main pthread)
 # Тесты матрицы
 add_executable(test_matrix 
     test_matrix.cpp
+    ${CMAKE_SOURCE_DIR}/Strategy.cpp
+    ${CMAKE_SOURCE_DIR}/GameMatrix.cpp
 )
 target_link_libraries(test_matrix GTest::gtest GTest::gtest_main pthread)
 
@@ -20,6 +22,7 @@ target_link_libraries(test_matrix GTest::gtest GTest::gtest_main pthread)
 add_executable(test_factory 
     test_factory.cpp
     ${CMAKE_SOURCE_DIR}/Strategy.cpp
+    ${CMAKE_SOURCE_DIR}/GameMatrix.cpp
 )
 target_link_libraries(test_factory GTest::gtest GTest::gtest_main pthread)
 
@@ -27,6 +30,7 @@ target_link_libraries(test_factory GTest::gtest GTest::gtest_main pthread)
 add_executable(test_simulator 
     test_simulator.cpp
     ${CMAKE_SOURCE_DIR}/Strategy.cpp
+    ${CMAKE_SOURCE_DIR}/GameMatrix.cpp
 )
 target_link_libraries(test_simulator GTest::gtest GTest::gtest_main pthread)
 

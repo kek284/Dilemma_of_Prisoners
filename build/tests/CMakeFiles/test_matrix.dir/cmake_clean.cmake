@@ -1,5 +1,9 @@
 file(REMOVE_RECURSE
   "CMakeFiles/test_matrix.dir/link.d"
+  "CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o"
+  "CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o.d"
+  "CMakeFiles/test_matrix.dir/__/Strategy.cpp.o"
+  "CMakeFiles/test_matrix.dir/__/Strategy.cpp.o.d"
   "CMakeFiles/test_matrix.dir/test_matrix.cpp.o"
   "CMakeFiles/test_matrix.dir/test_matrix.cpp.o.d"
   "test_matrix"

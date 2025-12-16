@@ -8,6 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/kozub/codic2dot0/all tasks/Lab_2/GameMatrix.cpp" "tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o" "gcc" "tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o.d"
+  "/home/kozub/codic2dot0/all tasks/Lab_2/Strategy.cpp" "tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.o" "gcc" "tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.o.d"
   "/home/kozub/codic2dot0/all tasks/Lab_2/tests/test_matrix.cpp" "tests/CMakeFiles/test_matrix.dir/test_matrix.cpp.o" "gcc" "tests/CMakeFiles/test_matrix.dir/test_matrix.cpp.o.d"
   "" "tests/test_matrix" "gcc" "tests/CMakeFiles/test_matrix.dir/link.d"
   )

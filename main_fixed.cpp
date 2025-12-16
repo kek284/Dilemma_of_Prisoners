@@ -1,3 +1,4 @@
+//main_fixed.cpp
 #include "command_line.h"
 #include "Strategy_factory.h"
 #include "Strategy_registration.h"
@@ -11,12 +12,12 @@
 // Простой турнирный класс
 class SimpleTournament {
 private:
-    Strategyfactory& factory;
+    StrategyFactory& factory;
     std::vector<std::string> strategies;
     int rounds;
     
 public:
-    SimpleTournament(Strategyfactory& f, const std::vector<std::string>& s, int r)
+    SimpleTournament(StrategyFactory& f, const std::vector<std::string>& s, int r)
         : factory(f), strategies(s), rounds(r) {}
     
     void run() {
@@ -112,10 +113,11 @@ int main(int argc, char* argv[]) {
     std::cout << std::endl;
     
     // Создаем фабрику
-    Strategyfactory factory;
+    StrategyFactory factory;
     
     registerAllStrategies(factory);
-    
+    factory.loadAllConfigs("configs"); // прогружаем конфиги
+
     // Проверяем режим
     if (cmd.mode == "tournament" || cmd.strategies.size() > 3) {
         SimpleTournament tournament(factory, cmd.strategies, cmd.steps);

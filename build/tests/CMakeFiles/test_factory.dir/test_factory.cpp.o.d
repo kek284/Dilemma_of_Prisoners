@@ -172,6 +172,7 @@ tests/CMakeFiles/test_factory.dir/test_factory.cpp.o: \
  /usr/include/c++/15.2.1/bits/ostream.tcc /usr/include/c++/15.2.1/istream \
  /usr/include/c++/15.2.1/bits/istream.tcc \
  /home/kozub/codic2dot0/all\ tasks/Lab_2/Strategy_registration.h \
+ /home/kozub/codic2dot0/all\ tasks/Lab_2/Strategy_factory.h \
  /home/kozub/codic2dot0/all\ tasks/Lab_2/game_matrix.h \
  /home/kozub/codic2dot0/all\ tasks/Lab_2/Simulator.h \
  /home/kozub/codic2dot0/all\ tasks/Lab_2/game_matrix.h \

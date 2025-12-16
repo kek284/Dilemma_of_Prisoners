@@ -182,12 +182,43 @@ test_simulator/fast:
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_simulator.dir/build.make tests/CMakeFiles/test_simulator.dir/build
 .PHONY : test_simulator/fast
 
+__/GameMatrix.o: __/GameMatrix.cpp.o
+.PHONY : __/GameMatrix.o
+
+# target to build an object file
+__/GameMatrix.cpp.o:
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matrix.dir/build.make tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.o
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_factory.dir/build.make tests/CMakeFiles/test_factory.dir/__/GameMatrix.cpp.o
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_simulator.dir/build.make tests/CMakeFiles/test_simulator.dir/__/GameMatrix.cpp.o
+.PHONY : __/GameMatrix.cpp.o
+
+__/GameMatrix.i: __/GameMatrix.cpp.i
+.PHONY : __/GameMatrix.i
+
+# target to preprocess a source file
+__/GameMatrix.cpp.i:
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matrix.dir/build.make tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.i
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_factory.dir/build.make tests/CMakeFiles/test_factory.dir/__/GameMatrix.cpp.i
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_simulator.dir/build.make tests/CMakeFiles/test_simulator.dir/__/GameMatrix.cpp.i
+.PHONY : __/GameMatrix.cpp.i
+
+__/GameMatrix.s: __/GameMatrix.cpp.s
+.PHONY : __/GameMatrix.s
+
+# target to generate assembly for a file
+__/GameMatrix.cpp.s:
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matrix.dir/build.make tests/CMakeFiles/test_matrix.dir/__/GameMatrix.cpp.s
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_factory.dir/build.make tests/CMakeFiles/test_factory.dir/__/GameMatrix.cpp.s
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_simulator.dir/build.make tests/CMakeFiles/test_simulator.dir/__/GameMatrix.cpp.s
+.PHONY : __/GameMatrix.cpp.s
+
 __/Strategy.o: __/Strategy.cpp.o
 .PHONY : __/Strategy.o
 
 # target to build an object file
 __/Strategy.cpp.o:
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_strategy.dir/build.make tests/CMakeFiles/test_strategy.dir/__/Strategy.cpp.o
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matrix.dir/build.make tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.o
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_factory.dir/build.make tests/CMakeFiles/test_factory.dir/__/Strategy.cpp.o
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_simulator.dir/build.make tests/CMakeFiles/test_simulator.dir/__/Strategy.cpp.o
 .PHONY : __/Strategy.cpp.o
@@ -198,6 +229,7 @@ __/Strategy.i: __/Strategy.cpp.i
 # target to preprocess a source file
 __/Strategy.cpp.i:
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_strategy.dir/build.make tests/CMakeFiles/test_strategy.dir/__/Strategy.cpp.i
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matrix.dir/build.make tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.i
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_factory.dir/build.make tests/CMakeFiles/test_factory.dir/__/Strategy.cpp.i
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_simulator.dir/build.make tests/CMakeFiles/test_simulator.dir/__/Strategy.cpp.i
 .PHONY : __/Strategy.cpp.i
@@ -208,6 +240,7 @@ __/Strategy.s: __/Strategy.cpp.s
 # target to generate assembly for a file
 __/Strategy.cpp.s:
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_strategy.dir/build.make tests/CMakeFiles/test_strategy.dir/__/Strategy.cpp.s
+	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matrix.dir/build.make tests/CMakeFiles/test_matrix.dir/__/Strategy.cpp.s
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_factory.dir/build.make tests/CMakeFiles/test_factory.dir/__/Strategy.cpp.s
 	cd "/home/kozub/codic2dot0/all tasks/Lab_2/build" && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_simulator.dir/build.make tests/CMakeFiles/test_simulator.dir/__/Strategy.cpp.s
 .PHONY : __/Strategy.cpp.s
@@ -321,6 +354,9 @@ help:
 	@echo "... test_matrix"
 	@echo "... test_simulator"
 	@echo "... test_strategy"
+	@echo "... __/GameMatrix.o"
+	@echo "... __/GameMatrix.i"
+	@echo "... __/GameMatrix.s"
 	@echo "... __/Strategy.o"
 	@echo "... __/Strategy.i"
 	@echo "... __/Strategy.s"
